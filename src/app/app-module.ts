@@ -6,13 +6,15 @@ import { App } from './app';
 import { NzLayoutModule } from 'ng-zorro-antd/layout';
 import { NzMenuModule } from 'ng-zorro-antd/menu';
 import { provideNzI18n } from 'ng-zorro-antd/i18n';
-import { en_US } from 'ng-zorro-antd/i18n';
 import { registerLocaleData } from '@angular/common';
-import en from '@angular/common/locales/en';
+import hu from '@angular/common/locales/hu';
+import { NZ_I18N, hu_HU } from 'ng-zorro-antd/i18n';
 import { provideAnimationsAsync } from '@angular/platform-browser/animations/async';
 import { provideHttpClient } from '@angular/common/http';
 
-registerLocaleData(en);
+registerLocaleData(hu);
+
+
 
 @NgModule({
   declarations: [
@@ -26,7 +28,7 @@ registerLocaleData(en);
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),
-    provideNzI18n(en_US),
+    provideNzI18n(hu_HU),
     provideAnimationsAsync(),
     provideHttpClient()
   ],
